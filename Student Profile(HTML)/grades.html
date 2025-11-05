@@ -4,75 +4,109 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Grades</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 </head>
 <body>
     <header>
-        <h1>📊 My Grades</h1>
+        <h1>🌸Welcome to the Student Profile </h1>
+            <p class="subtitle">Explore your courses, grades, and more!</p>
     </header>
-
-    <table border="1">
-        <caption>Grades Overview</caption>
-
-        <thead>
-    <tr>
-      <th>Course Name</th>
-      <th>Grade</th>
-      <th>Credits</th>
-    </tr>
-  </thead>
-
-  <tbody>
-    <tr>
-      <td>Foundation of IT</td>
-      <td>A</td>
-      <td>3</td>
-    </tr>
-    <tr>
-      <td>Mathematics</td>
-      <td>B+</td>
-      <td>4</td>
-    </tr>
-    <tr>
-      <td>DBMS</td>
-      <td>A-</td>
-      <td>3</td>
-    </tr>
-    <tr>
-      <td>Problem Solving</td>
-      <td>A</td>
-      <td>2</td>
-    </tr>
-    <tr>
-      <td>Environmental Science</td>
-      <td>B</td>
-      <td>3</td>
-    </tr>
-    <tr>
-      <td>Life Skills</td>
-      <td>A</td>
-      <td>2</td>
-    </tr>
-  </tbody>
-
-  <tfoot>
-    <tr>
-      <td colspan="2">Total Credits</td>
-      <td>17</td>
-    </tr>
-  </tfoot>
-    </table>
-
     <nav>
         <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="profile.html">Profile</a></li>
-            <li><a href="course.html">Course</a></li>
+            <li>  
+              <li><a href="index.html">Home</a></li>
+              <li><a href="profile.html">Student Profile</a></li>
+            <li><a href="course.html">Course Portal</a></li>
+            <li><a href="grades.html">Grades</a></li>
             <li><a href="feedback.html">Feedback</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-     <footer>
-        <p>© 2025 My Student Portal | Designed by Parmeet Kaur</p>
-    </footer>
+            <li><a href="contact.html">Contact</a></li></ul>
+        </ul></li> 
+      </nav>
+    <div id="grades" class="page-content">
+            <h1 class="heading">📊 My Grades</h1>
+
+            <table>
+                <caption>Grades Overview</caption>
+                <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Grade</th>
+                        <th>Credits</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Foundation of IT</td>
+                        <td>A</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>Mathematics</td>
+                        <td>B+</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>DBMS</td>
+                        <td>A-</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>Problem Solving</td>
+                        <td>A</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>Environmental Science</td>
+                        <td>B</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>Life Skills</td>
+                        <td>A</td>
+                        <td>2</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2"><strong>Total Credits</strong></td>
+                        <td><strong>17</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <div class="grades-summary">
+                <h2>🎓 Academic Performance Summary</h2>
+                <p class="grades-p">Excellent progress across all courses! You're maintaining a strong GPA with outstanding performance in Foundation of IT, Problem Solving, and Life Skills. Keep up the great work!</p>
+            </div>
+        </div>
+
+        
+    <footer class="footer">
+  <div class="footer-content">
+    <h2 class="footer-logo">🎓 Student Portal</h2>
+    <p class="footer-tagline">Empowering students with knowledge and technology.</p>
+
+    <div class="footer-socials">
+      <a href="https://wa.me/919999999999" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://twitter.com/" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="https://instagram.com/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="mailto:example@gmail.com" target="_blank" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+
+    <div class="footer-links">
+         <a href="index.html">Home</a>
+      <a href="grades.html">Grades</a>
+      <a href="profile.html">Profile</a>
+      <a href="courses.html">Courses</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <p class="footer-copy">&copy; 2025 Student Portal | Designed with ❤️ by Parmeet Kaur</p>
+  </div>
+</footer>
+
 </body>
 </html>
